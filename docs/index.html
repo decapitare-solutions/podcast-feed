@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Researching and Creating</title>
+<meta name="description" content="A weekday podcast reviewing marketing and generative AI news.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="cover.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b1416);--ink:light-dark(#241a1c,#fbeee4);--soft:light-dark(#66575a,#c9b6b2);--line:light-dark(#e6dad6,#443437);--red:#d9412b;--cream:#fff4e8;--gold:#ffd23f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Schibsted Grotesk",system-ui,sans-serif}
+a{color:inherit;text-underline-offset:3px}
+h1,h2,h3{line-height:1.08;margin:0;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:clamp(40px,7vw,68px);font-weight:800}
+h2{font-size:clamp(28px,4vw,40px);font-weight:800}
+h3{font-size:20px;line-height:1.25}
+p{margin:0;max-width:62ch}
+.band{padding:clamp(36px,6vw,76px) max(5vw,20px)}
+.wrap{max-width:1120px;margin:auto}
+.hero{background:var(--red);color:var(--cream)}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,64px);align-items:center}
+.hero img{width:100%;height:auto;aspect-ratio:1;display:block;border-radius:14px;box-shadow:0 18px 50px #0004}
+.hero p{font-size:20px;margin-top:18px}
+.hero p.tag{font-size:clamp(20px,2.6vw,26px);font-weight:500;margin-top:14px}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border:0;border-radius:99px;background:var(--gold);color:#241a1c;font:inherit;font-weight:700;line-height:1;text-decoration:none;cursor:pointer}
+.btn.line{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,48px);margin-top:32px}
+.cols p{margin-top:8px;color:var(--soft)}
+.feed{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 8px}
+.feed code{flex:1 1 280px;padding:13px 16px;border-radius:12px;border:1px solid var(--line);font:15px/1.45 ui-monospace,Menlo,monospace;overflow-wrap:anywhere;user-select:all}
+.ep{padding:28px 0;border-top:1px solid var(--line)}
+.ep:first-child{margin-top:28px}
+.ep small{display:block;font-size:15px;color:var(--soft);margin:6px 0 10px}
+.ep audio{width:100%;margin-top:16px;display:block}
+.ep p{white-space:pre-line}
+footer{background:#241a1c;color:var(--cream)}
+footer p{font-size:15px}
+footer p+p{margin-top:8px}
+@media(max-width:760px){.hero .wrap,.cols{grid-template-columns:1fr}.hero img{max-width:340px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero band"><div class="wrap">
+  <div>
+    <h1>Researching and Creating</h1>
+    <p class="tag">A Marketing and GenAI Review</p>
+    <p>The day's marketing and generative AI news in about 8 to 11 minutes, with credit to the people who reported it.</p>
+    <div class="acts"><a class="btn" href="#episodes">Listen now</a><a class="btn line" href="#subscribe">Subscribe</a></div>
+  </div>
+  <img src="cover.jpg" alt="Show cover: lines of text that look like a sound wave, with one line highlighted" width="1000" height="1000">
+</div></header>
+<main>
+<section class="band" id="about"><div class="wrap">
+  <h2>What you'll hear</h2>
+  <div class="cols">
+    <div><h3>Weekday evenings</h3><p>New episodes arrive around 5:30 PM Eastern on weekdays with news to cover. Quiet days are skipped.</p></div>
+    <div><h3>From the newsletters</h3><p>Stories start with marketing and AI newsletters, then get traced back to the original reporting.</p></div>
+    <div><h3>Sources included</h3><p>The show notes link to the original articles. Claims from vendors are identified as theirs.</p></div>
+  </div>
+</div></section>
+<section class="band" id="episodes" style="padding-top:0"><div class="wrap">
+  <h2>Episodes</h2>
+  <div id="list" aria-live="polite"><div class="ep"><p>Loading episodes&hellip;</p></div></div>
+</div></section>
+<section class="band" id="subscribe" style="padding-top:0"><div class="wrap">
+  <h2>Subscribe with the feed address</h2>
+  <div class="feed"><code id="feed">https://raw.githubusercontent.com/decapitare-solutions/podcast-feed/main/feed.xml</code><button class="btn" id="copy" type="button">Copy address</button></div>
+  <div class="cols">
+    <div><h3>Apple Podcasts</h3><p>In your Library, tap the More button, choose Follow a Show by URL, and paste the address.</p></div>
+    <div><h3>Overcast</h3><p>Tap the plus button, choose Add URL, and paste the address.</p></div>
+    <div><h3>Other apps</h3><p>Look for an option to add a podcast by URL. The show isn't listed in podcast directories, so searching for it won't work.</p></div>
+  </div>
+</div></section>
+</main>
+<footer class="band"><div class="wrap">
+  <p>Researched, written, and narrated with AI. The voice is computer-generated.</p>
+  <p>Music by Kevin MacLeod (<a href="https://incompetech.com/">incompetech.com</a>), licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Each episode names its track.</p>
+</div></footer>
+<script>
+{
+const feed = document.getElementById('feed').textContent.trim();
+const list = document.getElementById('list');
+const copy = document.getElementById('copy');
+
+copy.addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText(feed);
+    copy.textContent = 'Copied';
+  } catch {
+    getSelection().selectAllChildren(document.getElementById('feed'));
+    copy.textContent = 'Selected; now copy it';
+  }
+  setTimeout(() => { copy.textContent = 'Copy address'; }, 2500);
+});
+
+const make = (tag, text) => Object.assign(document.createElement(tag), text ? { textContent: text } : {});
+
+const message = text => {
+  const box = make('div');
+  box.className = 'ep';
+  box.append(make('p', text));
+  list.replaceChildren(box);
+};
+
+const minutes = value => {
+  const [h, m, s] = (value || '').split(':').map(Number);
+  return Number.isFinite(s) ? `${h * 60 + m}:${String(s).padStart(2, '0')}` : '';
+};
+
+const episode = item => {
+  const read = name => item.getElementsByTagName(name)[0]?.textContent.trim() || '';
+  const date = new Date(read('pubDate')).toLocaleDateString('en-US',
+    { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric', timeZone: 'America/New_York' });
+  const box = make('article');
+  box.className = 'ep';
+  const audio = make('audio');
+  audio.controls = true;
+  audio.preload = 'none';
+  audio.src = item.getElementsByTagName('enclosure')[0]?.getAttribute('url') || '';
+  audio.setAttribute('aria-label', read('title'));
+  box.append(make('h3', read('title')), make('small', [date, minutes(read('itunes:duration'))].filter(Boolean).join(', ')),
+    make('p', read('description')), audio);
+  return box;
+};
+
+fetch(feed, { cache: 'no-store' })
+  .then(response => {
+    if (!response.ok) throw new Error(response.status);
+    return response.text();
+  })
+  .then(text => {
+    const items = [...new DOMParser().parseFromString(text, 'application/xml').getElementsByTagName('item')];
+    if (items.length) list.replaceChildren(...items.slice(0, 20).map(episode));
+    else message('The first episode is on its way.');
+  })
+  .catch(() => message("Episodes couldn't load. Try again in a few minutes, or use the feed address below."));
+}
+</script>
+</body>
+</html>
