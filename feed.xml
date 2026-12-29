@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
     <title>Researching and Creating: A Marketing and GenAI Review</title>
     <link>https://github.com/decapitare-solutions/podcast-feed</link>
     <description>A weekday review of marketing and generative AI news, drawn mostly from email newsletters.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 22:58:30 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:48:08 +0000</lastBuildDate>
     <atom:link rel="self" href="https://raw.githubusercontent.com/decapitare-solutions/podcast-feed/main/feed.xml" type="application/rss+xml" />
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/" />
     <itunes:author>Researching and Creating</itunes:author>
@@ -15,5 +15,59 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Researching and Creating: Tuesday, December 29 - AI assistants get the keys to ad accounts</title>
+      <description>X and Google are letting AI assistants change live ad campaigns, and new data shows about half of ChatGPT's advertisers don't return the next month. Also: Google's AI click numbers, AI photos in retail, a hidden device check in Claude's desktop app, and TikTok's European deadline.
+
+"Inspired" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/</description>
+      <content:encoded>&lt;h3&gt;Researching and Creating: Tuesday, December 29, 2026&lt;/h3&gt;
+&lt;h3&gt;Ad buying moves into AI assistants&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;X promoted X Ads MCP, which connects an ad account to Grok, Claude, or ChatGPT. &lt;a href="https://ppc.land/elon-musks-way-to-advertise-tell-an-ai-skip-the-clicking/"&gt;PPC Land&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Gemini can pause Google Ads campaigns and change daily budgets in eligible accounts, after you confirm. &lt;a href="https://searchenginejournal.com/gemini-app-can-change-google-ads-daily-budgets-google-says/602887"&gt;Search Engine Journal&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Work and school accounts aren&amp;#x27;t supported. &lt;a href="https://ppc.land/gemini-can-pause-a-google-ads-campaign-work-accounts-need-not-apply/"&gt;PPC Land&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;ChatGPT ads: fast growth, weak retention&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Similarweb counted more than 181,000 advertisers, and U.S. click rates fell from July to November. &lt;a href="https://www.mediapost.com/publications/article/420303/chatgpt-has-an-ad-retention-challenge.html"&gt;MediaPost&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;About half of active advertisers ran an ad again the next month. Includes the data&amp;#x27;s limits. &lt;a href="https://ppc.land/chatgpts-advertisers-keep-arriving-half-of-them-dont-stay/"&gt;PPC Land&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;OpenAI&amp;#x27;s $3 billion annual pace is based on Cyber Monday. Also has OpenAI&amp;#x27;s response to separate studies. &lt;a href="https://letsdatascience.com/news/openais-3-billion-chatgpt-ads-run-rate-faces-churn-questions-03448163"&gt;Let&amp;#x27;s Data Science&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Google shows clicks from AI answers&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Search Console added clicks and click rates for AI features on December 1. &lt;a href="https://ppc.land/google-tags-uk-clicks-from-its-ai-answers-two-days-before-a-cma-deadline/"&gt;PPC Land&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Early results from publishers. &lt;a href="https://fastcompany.com/91654125/googles-new-ai-click-data-publishers-2027"&gt;Fast Company&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Google removed a cloud division post about falling clicks. &lt;a href="https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"&gt;TechCrunch&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;AI photography in retail&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Calvin Klein and others use AI images as shoppers say they dislike them. &lt;a href="https://www.modernretail.co/operations/consumers-hate-ai-ads-what-if-they-cant-tell/"&gt;Modern Retail&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;The 2025 survey on spotting AI photos. &lt;a href="https://clutch.co/press-releases/ai-imagery-survey-2025"&gt;Clutch&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;The year&amp;#x27;s social marketing trends. &lt;a href="https://www.marketingbrew.com/stories/biggest-social-marketing-trends-2026"&gt;Marketing Brew&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Anthropic removes a hidden device check&lt;/h3&gt;
+&lt;p&gt;Disclosure: this podcast is made with Anthropic&amp;#x27;s Claude.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;What developers found in the Claude desktop app. &lt;a href="https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"&gt;BleepingComputer&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Reaction and open questions. &lt;a href="https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic"&gt;TNW&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;The company&amp;#x27;s explanation and the versions that remove the code. &lt;a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"&gt;Anthropic&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;TikTok&amp;#x27;s European deadline&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;The fine, the required changes, and TikTok&amp;#x27;s response. &lt;a href="https://www.kbtx.com/2026/12/20/tiktok-fined-2-billion-eu-targets-features-that-keep-users-scrolling/"&gt;Associated Press, via KBTX&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;What it could mean for advertisers. &lt;a href="https://ppc.land/eu-fines-tiktok-eur1-91bn-over-an-app-that-functions-like-a-slot-machine/"&gt;PPC Land&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Music&lt;/h3&gt;
+&lt;p&gt;&amp;quot;Inspired&amp;quot; Kevin MacLeod (incompetech.com)&lt;/p&gt;
+&lt;p&gt;Licensed under Creative Commons: By Attribution 4.0 License&lt;/p&gt;
+&lt;p&gt;http://creativecommons.org/licenses/by/4.0/&lt;/p&gt;</content:encoded>
+      <enclosure url="https://raw.githubusercontent.com/decapitare-solutions/podcast-feed/main/episodes/20261229.mp3" length="5752057" type="audio/mpeg" />
+      <guid isPermaLink="false">episodes/20261229.mp3</guid>
+      <pubDate>Tue, 29 Dec 2026 21:48:08 +0000</pubDate>
+      <itunes:duration>00:07:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
