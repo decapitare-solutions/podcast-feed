@@ -5,7 +5,7 @@
     <link>https://github.com/decapitare-solutions/podcast-feed</link>
     <description>A weekday review of marketing and generative AI news, drawn mostly from email newsletters.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 21:48:08 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:45:22 +0000</lastBuildDate>
     <atom:link rel="self" href="https://raw.githubusercontent.com/decapitare-solutions/podcast-feed/main/feed.xml" type="application/rss+xml" />
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/" />
     <itunes:author>Researching and Creating</itunes:author>
@@ -15,6 +15,62 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Researching and Creating: Wednesday, December 30 - A Christmas break-in at Google</title>
+      <description>Somebody copied code from two of Google's Gemini models over Christmas, and Amazon has let in a shopping assistant months after blocking Meta's. Also: Meta's AI keeps changing ads, Vans picks the wrong Fugazi, a teenager sells ads on the walls at home, and BetterHelp finds followers in the comments.
+
+"George Street Shuffle" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/
+The music was slowed down and mixed under the narration.</description>
+      <content:encoded>&lt;h3&gt;Researching and Creating: Wednesday, December 30, 2026&lt;/h3&gt;
+&lt;h3&gt;Google says code was stolen from two Gemini models&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;What was copied, when, and what wasn&amp;#x27;t reached. &lt;a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"&gt;Google&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;The investor filing, the FBI, and the open question about model weights. &lt;a href="https://mlq.ai/news/google-says-an-attacker-copied-gemini-4-hydrogen-and-carbon-code/"&gt;MLQ, citing the Financial Times&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Amazon lets in one shopping assistant&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Amazon blocked Meta&amp;#x27;s Muse in September. &lt;a href="https://www.geekwire.com/2026/09/20/amazon-blocks-metas-muse-ai-assistant-in-new-standoff-over-agentic-shopping/"&gt;GeekWire&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;How the Instinct deal works. &lt;a href="https://geekwire.com/2026/amazon-strikes-ai-shopping-deal-with-instinct-keeps-the-checkout"&gt;GeekWire&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Paid listings in Instinct&amp;#x27;s suggestions. &lt;a href="https://www.techtimes.com/articles/332864/20261222/amazon-ai-shopping-joins-instinct-assistant-paid-listings-no-side-side-rivals.htm"&gt;Tech Times&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Ashu Garg&amp;#x27;s predictions for 2027. &lt;a href="https://foundationcapital.com/ideas/where-ai-is-heading-in-2027"&gt;Foundation Capital&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;OpenAI&amp;#x27;s plan for ads to cover its free users. &lt;a href="https://thedeepdive.ca/openai-reportedly-bets-on-ads-in-2027-to-cover-free-chatgpt-costs/"&gt;The Deep Dive, citing the Financial Times&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Meta&amp;#x27;s AI keeps changing ads&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Marketing Brew&amp;#x27;s most-read stories of the year. &lt;a href="https://www.marketingbrew.com/stories/marketing-brew-most-read-stories-of-2026"&gt;Marketing Brew&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;The patio ad and settings that turn back on (April). &lt;a href="https://www.marketingbrew.com/stories/2026/04/21/meta-ai-creative-tools-marketer-response"&gt;Marketing Brew&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;REI&amp;#x27;s bicycle (July). &lt;a href="https://thenextweb.com/news/meta-ai-ad-tools-brands-chaos"&gt;TNW, citing Business Insider&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Bookshop.org and Meta&amp;#x27;s updated terms (October). &lt;a href="https://www.contentgrip.com/meta-ai-ad-edits-liability/"&gt;ContentGrip, citing Adweek&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;The Harris Poll on AI in ads (June). &lt;a href="https://www.aaaa.org/blog/consumers-are-sick-and-tired-of-hearing-about-ai-all-the-time/"&gt;4A&amp;#x27;s&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;The wrong Fugazi&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;The year&amp;#x27;s best and worst brand partnerships. &lt;a href="https://www.marketingbrew.com/stories/our-favorite-and-least-favorite-brand-collaborations-of-2026"&gt;Marketing Brew&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;A timeline of the Vans shoe. &lt;a href="https://www.complex.com/style/a/mike-destefano/fugazi-vans-collaboration-timeline"&gt;Complex&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Ads on a bedroom wall&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Creators selling ad space in unusual places. &lt;a href="https://www.marketingbrew.com/stories/creators-selling-ad-space-strategy"&gt;Marketing Brew&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Shayla Wolfe&amp;#x27;s sales so far. &lt;a href="https://www.entrepreneur.com/business-news/this-teen-sold-ad-space-on-her-familys-walls-to-pay-for-college"&gt;Entrepreneur&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Laptop ads, and how hard results are to measure. &lt;a href="https://www.inc.com/annabel-burba/content-creators-selling-physical-ad-space-brands/91414552"&gt;Inc.&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;BetterHelp in the comments&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;How the team picks posts, and what it&amp;#x27;s gained. &lt;a href="https://www.marketingbrew.com/stories/betterhelp-comments-section-social-strategy-repeatable-scalable"&gt;Marketing Brew&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Music&lt;/h3&gt;
+&lt;p&gt;&amp;quot;George Street Shuffle&amp;quot; Kevin MacLeod (incompetech.com)&lt;/p&gt;
+&lt;p&gt;Licensed under Creative Commons: By Attribution 4.0 License&lt;/p&gt;
+&lt;p&gt;http://creativecommons.org/licenses/by/4.0/&lt;/p&gt;
+&lt;p&gt;The music was slowed down and mixed under the narration.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://raw.githubusercontent.com/decapitare-solutions/podcast-feed/main/episodes/20261230.mp3" length="5928830" type="audio/mpeg" />
+      <guid isPermaLink="false">episodes/20261230.mp3</guid>
+      <pubDate>Wed, 30 Dec 2026 21:45:22 +0000</pubDate>
+      <itunes:duration>00:08:14</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Researching and Creating: Tuesday, December 29 - AI assistants get the keys to ad accounts</title>
       <description>X and Google are letting AI assistants change live ad campaigns, and new data shows about half of ChatGPT's advertisers don't return the next month. Also: Google's AI click numbers, AI photos in retail, a hidden device check in Claude's desktop app, and TikTok's European deadline.
