@@ -5,7 +5,7 @@
     <link>https://github.com/decapitare-solutions/podcast-feed</link>
     <description>A weekday review of marketing and generative AI news, drawn mostly from email newsletters.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 21:45:22 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 21:49:34 +0000</lastBuildDate>
     <atom:link rel="self" href="https://raw.githubusercontent.com/decapitare-solutions/podcast-feed/main/feed.xml" type="application/rss+xml" />
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/" />
     <itunes:author>Researching and Creating</itunes:author>
@@ -15,6 +15,55 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Researching and Creating: Thursday, December 31 - SpaceX trained Grok with a rival's AI</title>
+      <description>SpaceX engineers used Anthropic's Claude to help train Grok, The New York Times reports, and Meta plans to bring its newest video generator to its ad tools. Also: Meta's AI chief apologizes, researchers give sworn statements in a four-state AI lawsuit, and Firefox gains users from a European law.
+
+"George Street Shuffle" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/
+The music was slowed down and mixed under the narration.</description>
+      <content:encoded>&lt;h3&gt;Researching and Creating: Thursday, December 31, 2026&lt;/h3&gt;
+&lt;h3&gt;SpaceX, Claude, and Grok&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;What The New York Times reported, and Elon Musk&amp;#x27;s response. &lt;a href="https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"&gt;The Next Web&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;How Tesla&amp;#x27;s engineers lost access. &lt;a href="https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/"&gt;Electrek&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Anthropic&amp;#x27;s audit rights and its computing deal with SpaceX. &lt;a href="https://finance.yahoo.com/technology/article/spacex-stopped-using-anthropics-ai-to-train-grok-after-getting-caught-nyt-reports-164029343.html"&gt;Yahoo Finance&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;New image and video generators for ads&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Muse Video 2, Muse Image 2, and Meta&amp;#x27;s plans for its ad tools. &lt;a href="https://ppc.land/thirty-seconds-sound-included-metas-new-video-model-heads-for-ad-tools/"&gt;PPC Land&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Qwen-Image-3.5&amp;#x27;s features and prices. &lt;a href="https://www.qwencloud.com/models/qwen-image-3.5"&gt;Alibaba&amp;#x27;s Qwen Cloud&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Meta&amp;#x27;s AI chief apologizes&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;The recording from last summer&amp;#x27;s retreat. &lt;a href="https://www.inquirer.com/news/nation-world/meta-ai-chief-private-speech-ai-replace-humans-alexandr-wang-zuckerberg-20261229.html"&gt;The New York Times, via The Philadelphia Inquirer&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;The apology. &lt;a href="https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/"&gt;Engadget&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Nate Silver on the public&amp;#x27;s view of AI. &lt;a href="https://www.natesilver.net/p/nobody-asked-for-this-ai-future"&gt;Silver Bulletin&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;The September poll. &lt;a href="https://www.ksat.com/news/politics/2026/10/08/most-americans-think-artificial-intelligence-is-developing-too-fast-a-new-ap-norc-poll-finds/"&gt;AP, via KSAT&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Sworn statements in the four-state AI lawsuit&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;What the researchers said, and the companies&amp;#x27; responses. &lt;a href="https://www.claimsjournal.com/news/national/2026/12/29/342039.htm"&gt;Reuters, via Claims Journal&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;The court filing, and what an order could mean for ad products. &lt;a href="https://ppc.land/former-openai-and-anthropic-staff-swear-safety-rules-bent-before-launches/"&gt;PPC Land&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Five CEOs are due to testify on February 9. &lt;a href="https://www.washingtontimes.com/news/2026/dec/29/top-ai-company-leaders-set-testify-congress-february-security-fears/"&gt;AP, via The Washington Times&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Firefox and Europe&amp;#x27;s browser rule&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Mozilla&amp;#x27;s CEO on users gained and lost. &lt;a href="https://fortune.com/2026/12/29/firefox-browser-revenue-ceo-anthony-enzor-demeo-interview/"&gt;Fortune&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;How the browser list works, and use of the AI switch. &lt;a href="https://thenextweb.com/news/firefox-8-million-users-eu-browser-choice-mozilla-ceo"&gt;The Next Web&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Music&lt;/h3&gt;
+&lt;p&gt;&amp;quot;George Street Shuffle&amp;quot; Kevin MacLeod (incompetech.com)&lt;/p&gt;
+&lt;p&gt;Licensed under Creative Commons: By Attribution 4.0 License&lt;/p&gt;
+&lt;p&gt;http://creativecommons.org/licenses/by/4.0/&lt;/p&gt;
+&lt;p&gt;The music was slowed down and mixed under the narration.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://raw.githubusercontent.com/decapitare-solutions/podcast-feed/main/episodes/20261231.mp3" length="6478655" type="audio/mpeg" />
+      <guid isPermaLink="false">episodes/20261231.mp3</guid>
+      <pubDate>Thu, 31 Dec 2026 21:49:34 +0000</pubDate>
+      <itunes:duration>00:09:00</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Researching and Creating: Wednesday, December 30 - A Christmas break-in at Google</title>
       <description>Somebody copied code from two of Google's Gemini models over Christmas, and Amazon has let in a shopping assistant months after blocking Meta's. Also: Meta's AI keeps changing ads, Vans picks the wrong Fugazi, a teenager sells ads on the walls at home, and BetterHelp finds followers in the comments.
