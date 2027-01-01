@@ -5,7 +5,7 @@
     <link>https://github.com/decapitare-solutions/podcast-feed</link>
     <description>A weekday review of marketing and generative AI news, drawn mostly from email newsletters.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 21:49:34 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:48:27 +0000</lastBuildDate>
     <atom:link rel="self" href="https://raw.githubusercontent.com/decapitare-solutions/podcast-feed/main/feed.xml" type="application/rss+xml" />
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/" />
     <itunes:author>Researching and Creating</itunes:author>
@@ -15,6 +15,64 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Researching and Creating: Friday, January 1 - Snapchat limits teens to 90 minutes a day</title>
+      <description>Snapchat will shut teenagers out of its feeds after 90 minutes a day in most states, and Anthropic says it sent the titles of customers' Claude chats to an outside company. Also: Greece bars children under 15 from social media, big companies shrink their payrolls, AI developers face a deadline to hire auditors, and dating apps throw more parties.
+
+"Inspired" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/
+The music was slowed down and mixed under the narration.</description>
+      <content:encoded>&lt;h3&gt;Researching and Creating: Friday, January 1, 2027&lt;/h3&gt;
+&lt;h3&gt;Snapchat&amp;#x27;s limits for teens&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;What Snap agreed to, and the cost. &lt;a href="https://newsroom.snap.com/snap-attorneys-general-new-protections-for-teens-on-snapchat"&gt;Snap&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;The daily limit, the overnight block, and how Meta&amp;#x27;s deal compares. &lt;a href="https://thenextweb.com/news/snap-settlement-39-attorneys-general-teens-90-minute-limit"&gt;The Next Web&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Ads in the Chat tab, filters, and age checks. &lt;a href="https://ppc.land/snapchat-will-cut-teens-off-after-90-minutes-a-day-chat-stays-open/"&gt;PPC Land&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;How Snap&amp;#x27;s shares moved. &lt;a href="https://scmp.com/news/world/united-states-canada/article/3379865/snap-pay-us500-million-overhaul-platform-settle-us-teenage-addiction-claims"&gt;South China Morning Post&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Greece&amp;#x27;s social media ban for children under 15&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;How the law works, and plans in other countries. &lt;a href="https://www.nbcnewyork.com/news/national-international/social-media-ban-children-under-15-goes-effect-greece-new-years-day/6589859/"&gt;AP, via NBC New York&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Which platforms it covers, and results from Australia. &lt;a href="https://thenextweb.com/news/greece-social-media-ban-under-15-starts-1-january"&gt;The Next Web&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Anthropic, OpenAI, and customer data&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;What Anthropic shared with Sift, and when. &lt;a href="https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"&gt;Anthropic&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Anthropic&amp;#x27;s apology. &lt;a href="https://ca.finance.yahoo.com/news/anthropic-says-claude-unintentionally-sent-044810873.html"&gt;Investing.com, via Yahoo Finance&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;David Bellamy&amp;#x27;s findings. &lt;a href="https://hol.org/blog/claude-desktop-sift-chat-titles"&gt;HOL&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;The proposed class action over Umber Finch. &lt;a href="https://www.hallattorneys.com/dockets/anthropic"&gt;Hall Attorneys&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;OpenAI&amp;#x27;s desktop app and code uploads. &lt;a href="https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/"&gt;The Decoder&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Big companies shrink their payrolls&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;The original report. &lt;a href="https://www.wsj.com/economy/jobs/the-biggest-u-s-public-companies-have-become-job-destroyers-cca673e6"&gt;The Wall Street Journal&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;A summary of the figures. &lt;a href="https://wearesavers.com/world/us/2027/01/01/sp-500-employment-falls-900000-2026"&gt;We Are Savers&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;A deadline for AI auditors&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;What six companies promised the White House, and the criticism. &lt;a href="https://thenextweb.com/news/ai-safety-auditors-deadline-trump-task-force-accord"&gt;The Next Web&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Dating apps and in-person events&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;The latest report. &lt;a href="https://www.ft.com/content/b6a70e80-7f39-4a6f-84c4-db2ce6c8425c"&gt;Financial Times&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;User numbers, the survey, and Bumble&amp;#x27;s events. &lt;a href="https://fortune.com/2026/09/20/dating-apps-tinder-bumble-breeze-irl-events-gen-z-swipe-fatigue/"&gt;Fortune&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Tinder&amp;#x27;s events and how it promoted them. &lt;a href="https://marketingdive.com/news/tinder-expands-events-as-it-chases-gen-z-connection/825954"&gt;Marketing Dive&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Tinder&amp;#x27;s expansion to more than 50 cities. &lt;a href="https://www.itv.com/news/2026-10-19/singletons-want-to-meet-in-real-life-were-embracing-that-says-tinder-boss"&gt;ITV News&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Feeld&amp;#x27;s events. &lt;a href="https://mezha.net/eng/?p=3722509"&gt;Mezha, citing CNN&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Dating Sunday. &lt;a href="https://www.eventmarketer.com/article/dating-app-events-going-offline-loneliness-epidemic/"&gt;Event Marketer&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Music&lt;/h3&gt;
+&lt;p&gt;&amp;quot;Inspired&amp;quot; Kevin MacLeod (incompetech.com)&lt;/p&gt;
+&lt;p&gt;Licensed under Creative Commons: By Attribution 4.0 License&lt;/p&gt;
+&lt;p&gt;http://creativecommons.org/licenses/by/4.0/&lt;/p&gt;
+&lt;p&gt;The music was slowed down and mixed under the narration.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://raw.githubusercontent.com/decapitare-solutions/podcast-feed/main/episodes/20270101.mp3" length="6819737" type="audio/mpeg" />
+      <guid isPermaLink="false">episodes/20270101.mp3</guid>
+      <pubDate>Fri, 01 Jan 2027 21:48:27 +0000</pubDate>
+      <itunes:duration>00:09:28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Researching and Creating: Thursday, December 31 - SpaceX trained Grok with a rival's AI</title>
       <description>SpaceX engineers used Anthropic's Claude to help train Grok, The New York Times reports, and Meta plans to bring its newest video generator to its ad tools. Also: Meta's AI chief apologizes, researchers give sworn statements in a four-state AI lawsuit, and Firefox gains users from a European law.
